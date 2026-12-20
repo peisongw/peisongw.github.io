@@ -25,7 +25,7 @@ arXiv preprint, 2026 <br>
 * CP-Agent: A Calibrated Risk-Controlled Agent for Feedback-Driven Competitive Programming. <br>
 [[paper](https://arxiv.org/abs/2605.24693)], [[repo](https://github.com/NineAbyss/CP-Agent)] <br>
 **Peisong Wang**, Bowen Liu, Zehua Li, Yuyao Wang, Zhiwei Ma, Yuhan Li, Jia Li. <br>
-WSDM 2027 (Findings) <br>
+WSDM 2027 Findings <br>
 
 ## 2025
 
@@ -37,7 +37,7 @@ ICLR 2026 <br>
 * Sentient Agent as a Judge: Evaluating Higher-Order Social Cognition in Large Language Models. <br>
 [[paper](https://aclanthology.org/2026.findings-acl.1905/)], [[arXiv](https://arxiv.org/abs/2505.02847)], [[repo](https://github.com/Tencent/DigitalHuman/tree/main/SAGE)] <br>
 Bang Zhang^, Ruotian Ma^, Qingxuan Jiang^, **Peisong Wang**^, Jiaqi Chen, Zheng Xie, Xingyu Chen, Yue Wang, Fanghua Ye, Jian Li, Yifan Yang, Zhaopeng Tu, Xiaolong Li. <br>
-ACL 2026 (Findings) <br>
+ACL 2026 Findings <br>
 
 * SPC: Evolving Self-Play Critic via Adversarial Games for LLM Reasoning. <br>
 [[paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cb7baa005c239c1c7c4098c2a9e00450-Abstract-Conference.html)], [[arXiv](https://arxiv.org/abs/2504.19162)], [[repo](https://github.com/chen-judge/SPC/)] <br>
