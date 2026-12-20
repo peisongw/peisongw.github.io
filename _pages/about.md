@@ -68,6 +68,10 @@ HKUST (GZ) 2026 Fall DSAA 5002 - Data Mining and Knowledge Discovery in Data Sci
 
 HKUST (GZ) 2026 Spring UFUG 2602 - Data Structure and Algorithm Design (As TA).
 
+Talk
+======
+[Self-Play for Training and Evaluating Large Language Models](https://mp.weixin.qq.com/s/Y08kxaKha6prg8yU_Q4VHQ)
+
 Services
 ======
 Gold Reviewer of ICML2026.
