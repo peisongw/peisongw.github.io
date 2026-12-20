@@ -34,8 +34,8 @@ News
 
 2026.1 Our paper [RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents](https://arxiv.org/abs/2507.03112) is accepted by ICLR'26!
 
-<details markdown="1">
-<summary style="cursor: pointer;">Before 2026</summary>
+<details class="news-archive" markdown="1">
+<summary>Before 2026</summary>
 
 2025.9 I start my doctoral program in HKUST (GZ).
 

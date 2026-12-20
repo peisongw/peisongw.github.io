@@ -100,6 +100,31 @@
     font-size: $type-size-6;
   }
 
+  .news-archive {
+    margin-bottom: 1.5em;
+
+    > summary {
+      width: fit-content;
+      color: darken($link-color, 20%);
+      font-size: $type-size-4;
+      font-weight: bold;
+      cursor: pointer;
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+
+    &[open] > summary {
+      margin-bottom: 0.6em;
+    }
+
+    > p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
   /* blockquote citations */
   blockquote + .small {
     margin-top: -1.5em;
